@@ -16,7 +16,7 @@ The Presidential Volunteer Service Award (PVSA) minutes rollup field must be mod
 #### Procedure
 
 1. **Log into Power Apps Admin Center**
-   - Navigate to [https://admin.powerapps.com/](https://admin.powerapps.com/)
+   - Navigate to [https://make.powerapps.com/](https://make.powerapps.com/)
    - Use your administrator credentials to authenticate
 
    ![Power Apps Admin Login]
@@ -24,7 +24,7 @@ The Presidential Volunteer Service Award (PVSA) minutes rollup field must be mod
 
 2. **Navigate to Zodiac Solution**
    - From the left navigation panel, select "Solutions"
-   - Locate and click on "Zodiac Data System Solution"
+   - Locate and click on "Zodiac System"
 
    ![Solutions Navigation]
    *[Screenshot placeholder: Solutions list with Zodiac highlighted]*
