@@ -71,16 +71,16 @@ The Presidential Volunteer Service Award (PVSA) minutes rollup field must be mod
 
 ---
 
-## Power Pages License Renewal (February 2nd)
+## Power Pages Web Key Renewal (February 2nd)
 
-The Power Pages portal requires annual license renewal to maintain continuous service.
+The Power Pages portal requires annual web authentication key renewal to maintain continuous service.
 
 #### Prerequisites
 - Administrator access to Microsoft Power Platform admin center
-- Licensing budget approval
-- Current license information
 
 #### Procedure
+
+- Microsoft help page for this issue: [https://learn.microsoft.com/en-us/power-pages/admin/manage-auth-key/](https://learn.microsoft.com/en-us/power-pages/admin/manage-auth-key/)
 
 1. **Log into Microsoft Power Platform Admin Center**
    - Navigate to [https://admin.powerplatform.microsoft.com/](https://admin.powerplatform.microsoft.com/)
@@ -89,60 +89,25 @@ The Power Pages portal requires annual license renewal to maintain continuous se
    ![Power Platform Admin Center]
    *[Screenshot placeholder: Power Platform Admin Center login]*
 
-2. **Access Licensing Section**
-   - From the left navigation menu, select "Resources" → "Capacity"
-   - Navigate to the "Add-ons" tab
+2. **Access Auth Key Section**
+   - From the left navigation menu, select "Resources" → "Power Pages Site"
+   - Select the site (PVSA Hour Input) for which you want to manage the website authentication key.
 
    ![Licensing Navigation]
    *[Screenshot placeholder: Resources menu with Capacity highlighted]*
 
-3. **Locate Power Pages License**
-   - Find the "Power Pages" section in the licensing table
-   - Note the current expiration date (should be February 2nd)
+3. **Renew Authentication Key**
+   - Select **Update Key**
+   - Select OK in the message. The update process starts, and a message is displayed.
 
    ![Power Pages License]
    *[Screenshot placeholder: License table with Power Pages entry highlighted]*
 
-4. **Initiate Renewal Process**
-   - Click "Manage" next to the Power Pages license
-   - Select "Renew License"
-   - Choose the appropriate subscription plan (maintain current tier unless requirements have changed)
+4. **Verify Expiration Date**
+   - Note the verification date and remember to renew it next year
 
-   ![Renewal Interface]
-   *[Screenshot placeholder: License renewal dialog]*
-
-5. **Complete Payment Process**
-   - Enter or confirm payment information
-   - Review the renewal terms and conditions
-   - Confirm the transaction
-
-   ![Payment Confirmation]
-   *[Screenshot placeholder: Payment screen]*
-
-6. **Verify License Activation**
-   - After completing the renewal process, return to the Capacity page
-   - Confirm that the Power Pages license now shows the updated expiration date (February 2nd of next year)
-   - Check that the status shows as "Active"
-
-   ![License Verification]
-   *[Screenshot placeholder: Updated license information]*
-
-7. **Test Portal Functionality**
-   - Navigate to both admin and volunteer portals
-   - Verify that all pages load correctly
-   - Test a sample workflow to ensure system functions normally
-
-   ![Portal Testing]
-   *[Screenshot placeholder: Successfully loaded portal page]*
-
-8. **Document Renewal**
-   - Update the system documentation with:
-     - Date of renewal
-     - New expiration date
-     - License key (store securely)
-     - Cost center or budget code used
-   - Set calendar reminder for next year's renewal
-
+5. **Troubleshooting**
+   - see [https://learn.microsoft.com/en-us/power-pages/admin/manage-auth-key/](https://learn.microsoft.com/en-us/power-pages/admin/manage-auth-key/)
 ---
 
 ## Fiscal Year Automatic Update Verification
