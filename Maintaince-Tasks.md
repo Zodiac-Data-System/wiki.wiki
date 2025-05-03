@@ -114,7 +114,7 @@ The Power Pages portal requires annual web authentication key renewal to maintai
 - When the developer environment (the environment that starts with your name) wasn't frequently used, it might be disabled by Microsoft and potentially deleted. Therefore it is crucial to re-enable it. 
 
 ![error of disabled environment]
-*[blob:https://github.com/985b6684-481a-4831-9bca-83a7fe68bddc]*
+*[https://raw.githubusercontent.com/Zodiac-Data-System/wiki/refs/heads/main/asset/image.png]*
 ---
 
 ## Fiscal Year Automatic Update Verification
