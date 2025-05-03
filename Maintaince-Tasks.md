@@ -109,6 +109,11 @@ The Power Pages portal requires annual web authentication key renewal to maintai
 5. **Troubleshooting**
    - see [https://learn.microsoft.com/en-us/power-pages/admin/manage-auth-key/](https://learn.microsoft.com/en-us/power-pages/admin/manage-auth-key/)
 ---
+## Dev Environment Renewal (When Inactive)
+
+When the developer environment (the environment that starts with your name) wasn't frequently used, it might be disabled by Microsoft and potentially deleted. Therefore it is crucial to re-enable it. 
+![error of disabled environment][https://cdn.discordapp.com/attachments/1044397647009689632/1368288853005303969/image.png?ex=6817adcc&is=68165c4c&hm=8e96e8dc397e2d7a6486926804bfcd24df0d745cd875b6e1d8cb7dd41a8db61e&]
+---
 
 ## Fiscal Year Automatic Update Verification
 
